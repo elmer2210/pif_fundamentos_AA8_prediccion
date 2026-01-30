@@ -1,0 +1,1697 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_ce70efbe1519ae59466de08361d100ef {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_ce70efbe1519ae59466de08361d100ef" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_ce70efbe1519ae59466de08361d100ef = L.map(
+                "map_ce70efbe1519ae59466de08361d100ef",
+                {
+                    center: [-0.1865, -78.4891],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 13,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_9aa790ae3ca12324b3e5f8fe1bc6ef62 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_9aa790ae3ca12324b3e5f8fe1bc6ef62.addTo(map_ce70efbe1519ae59466de08361d100ef);
+        
+    
+            var marker_383fb297966d3b6edc664181a8841411 = L.marker(
+                [-0.2295, -78.5243],
+                {
+}
+            ).addTo(map_ce70efbe1519ae59466de08361d100ef);
+        
+    
+            var icon_1c28625449d8bda4dbc1ec51dee3f91a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "pink",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_d46dafd1f6accb09fc68ca68cdae4347 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_aa174ad057f319218e0e8dfe1947caec = $(`<div id="html_aa174ad057f319218e0e8dfe1947caec" style="width: 100.0%; height: 100.0%;">Teleférico de Quito - 1 visitas</div>`)[0];
+                popup_d46dafd1f6accb09fc68ca68cdae4347.setContent(html_aa174ad057f319218e0e8dfe1947caec);
+            
+        
+
+        marker_383fb297966d3b6edc664181a8841411.bindPopup(popup_d46dafd1f6accb09fc68ca68cdae4347)
+        ;
+
+        
+    
+    
+                marker_383fb297966d3b6edc664181a8841411.setIcon(icon_1c28625449d8bda4dbc1ec51dee3f91a);
+            
+    
+            var marker_6c238efbdcbbedd273a11801d05a5db0 = L.marker(
+                [-0.1895, -78.4888],
+                {
+}
+            ).addTo(map_ce70efbe1519ae59466de08361d100ef);
+        
+    
+            var icon_5f70b783ad51eff62ec2b1d232d9f399 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_7bf09824735d24a7fab29ac25e715cc8 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ba5a14f41400cca1c553ca86dfc880db = $(`<div id="html_ba5a14f41400cca1c553ca86dfc880db" style="width: 100.0%; height: 100.0%;">Domicilio - La Floresta - 1 visitas</div>`)[0];
+                popup_7bf09824735d24a7fab29ac25e715cc8.setContent(html_ba5a14f41400cca1c553ca86dfc880db);
+            
+        
+
+        marker_6c238efbdcbbedd273a11801d05a5db0.bindPopup(popup_7bf09824735d24a7fab29ac25e715cc8)
+        ;
+
+        
+    
+    
+                marker_6c238efbdcbbedd273a11801d05a5db0.setIcon(icon_5f70b783ad51eff62ec2b1d232d9f399);
+            
+    
+            var marker_78def380c08b137ee68b50efd7512146 = L.marker(
+                [-0.1894, -78.4889],
+                {
+}
+            ).addTo(map_ce70efbe1519ae59466de08361d100ef);
+        
+    
+            var icon_8baefcd2584243ffeb5ebf3d386c70c8 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_693359f3468aff4162eeb0986af1c67e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e4e332aac01869c6aa68072b234a57a3 = $(`<div id="html_e4e332aac01869c6aa68072b234a57a3" style="width: 100.0%; height: 100.0%;">Domicilio - La Floresta - 1 visitas</div>`)[0];
+                popup_693359f3468aff4162eeb0986af1c67e.setContent(html_e4e332aac01869c6aa68072b234a57a3);
+            
+        
+
+        marker_78def380c08b137ee68b50efd7512146.bindPopup(popup_693359f3468aff4162eeb0986af1c67e)
+        ;
+
+        
+    
+    
+                marker_78def380c08b137ee68b50efd7512146.setIcon(icon_8baefcd2584243ffeb5ebf3d386c70c8);
+            
+    
+            var marker_2658d8b157a119cf1a570b083caaed93 = L.marker(
+                [-0.1893, -78.489],
+                {
+}
+            ).addTo(map_ce70efbe1519ae59466de08361d100ef);
+        
+    
+            var icon_439431ded9fde27fa38b1e4e5b8db128 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_d6afb713fb6a9f6eb7d9e56e76f13ffc = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5ab49a00abfc322d20570598c1df690f = $(`<div id="html_5ab49a00abfc322d20570598c1df690f" style="width: 100.0%; height: 100.0%;">Domicilio - La Floresta - 1 visitas</div>`)[0];
+                popup_d6afb713fb6a9f6eb7d9e56e76f13ffc.setContent(html_5ab49a00abfc322d20570598c1df690f);
+            
+        
+
+        marker_2658d8b157a119cf1a570b083caaed93.bindPopup(popup_d6afb713fb6a9f6eb7d9e56e76f13ffc)
+        ;
+
+        
+    
+    
+                marker_2658d8b157a119cf1a570b083caaed93.setIcon(icon_439431ded9fde27fa38b1e4e5b8db128);
+            
+    
+            var marker_647f05d31688305d010a4885087aad80 = L.marker(
+                [-0.1892, -78.4891],
+                {
+}
+            ).addTo(map_ce70efbe1519ae59466de08361d100ef);
+        
+    
+            var icon_8eeaabfb478ea03736587d1f76aad1fd = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_4d23ea130e559c4a69415193d0398f5e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_900c31ec54a2c4d88d231496720c148e = $(`<div id="html_900c31ec54a2c4d88d231496720c148e" style="width: 100.0%; height: 100.0%;">Domicilio - La Floresta - 3 visitas</div>`)[0];
+                popup_4d23ea130e559c4a69415193d0398f5e.setContent(html_900c31ec54a2c4d88d231496720c148e);
+            
+        
+
+        marker_647f05d31688305d010a4885087aad80.bindPopup(popup_4d23ea130e559c4a69415193d0398f5e)
+        ;
+
+        
+    
+    
+                marker_647f05d31688305d010a4885087aad80.setIcon(icon_8eeaabfb478ea03736587d1f76aad1fd);
+            
+    
+            var marker_536a8867e423cc8bc631cd68f6e68b34 = L.marker(
+                [-0.1891, -78.4892],
+                {
+}
+            ).addTo(map_ce70efbe1519ae59466de08361d100ef);
+        
+    
+            var icon_a4ac4d2ae4349424311d0f7aa36e04ab = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_d5ede8d01fe4a121094f37014238194a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_370ac755499fed20f957679af9df5365 = $(`<div id="html_370ac755499fed20f957679af9df5365" style="width: 100.0%; height: 100.0%;">Domicilio - La Floresta - 1 visitas</div>`)[0];
+                popup_d5ede8d01fe4a121094f37014238194a.setContent(html_370ac755499fed20f957679af9df5365);
+            
+        
+
+        marker_536a8867e423cc8bc631cd68f6e68b34.bindPopup(popup_d5ede8d01fe4a121094f37014238194a)
+        ;
+
+        
+    
+    
+                marker_536a8867e423cc8bc631cd68f6e68b34.setIcon(icon_a4ac4d2ae4349424311d0f7aa36e04ab);
+            
+    
+            var marker_6fa73a481da15a41583e567ac6a83395 = L.marker(
+                [-0.1891, -78.489],
+                {
+}
+            ).addTo(map_ce70efbe1519ae59466de08361d100ef);
+        
+    
+            var icon_5fd2ddb12e5559c89b2cb2089a541b22 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_00bfb4914d300b88e954caac4c9e8446 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7cb68da3eeb350cb83775d6f5c618e0a = $(`<div id="html_7cb68da3eeb350cb83775d6f5c618e0a" style="width: 100.0%; height: 100.0%;">Domicilio - La Floresta - 1 visitas</div>`)[0];
+                popup_00bfb4914d300b88e954caac4c9e8446.setContent(html_7cb68da3eeb350cb83775d6f5c618e0a);
+            
+        
+
+        marker_6fa73a481da15a41583e567ac6a83395.bindPopup(popup_00bfb4914d300b88e954caac4c9e8446)
+        ;
+
+        
+    
+    
+                marker_6fa73a481da15a41583e567ac6a83395.setIcon(icon_5fd2ddb12e5559c89b2cb2089a541b22);
+            
+    
+            var marker_e1afd7127a3f605eb41349dc2a1606b2 = L.marker(
+                [-0.189, -78.4893],
+                {
+}
+            ).addTo(map_ce70efbe1519ae59466de08361d100ef);
+        
+    
+            var icon_dd314c266057252167ea970a4b1fc06d = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_34f061ddfa5aa5be363b7af70f3efc43 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3aece10294584f3dc665ef1a6af66cdb = $(`<div id="html_3aece10294584f3dc665ef1a6af66cdb" style="width: 100.0%; height: 100.0%;">Domicilio - La Floresta - 1 visitas</div>`)[0];
+                popup_34f061ddfa5aa5be363b7af70f3efc43.setContent(html_3aece10294584f3dc665ef1a6af66cdb);
+            
+        
+
+        marker_e1afd7127a3f605eb41349dc2a1606b2.bindPopup(popup_34f061ddfa5aa5be363b7af70f3efc43)
+        ;
+
+        
+    
+    
+                marker_e1afd7127a3f605eb41349dc2a1606b2.setIcon(icon_dd314c266057252167ea970a4b1fc06d);
+            
+    
+            var marker_794d8bad92844b3668282ef548e6ba30 = L.marker(
+                [-0.1856, -78.4912],
+                {
+}
+            ).addTo(map_ce70efbe1519ae59466de08361d100ef);
+        
+    
+            var icon_5e40ea598cd5d3ab4c50632ec2ff75e3 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "white",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_a27d4da258f0b60d15186252fd155ed9 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_856b09786a360412aca25862c992b616 = $(`<div id="html_856b09786a360412aca25862c992b616" style="width: 100.0%; height: 100.0%;">Hospital Metropolitano - 1 visitas</div>`)[0];
+                popup_a27d4da258f0b60d15186252fd155ed9.setContent(html_856b09786a360412aca25862c992b616);
+            
+        
+
+        marker_794d8bad92844b3668282ef548e6ba30.bindPopup(popup_a27d4da258f0b60d15186252fd155ed9)
+        ;
+
+        
+    
+    
+                marker_794d8bad92844b3668282ef548e6ba30.setIcon(icon_5e40ea598cd5d3ab4c50632ec2ff75e3);
+            
+    
+            var marker_18f1f2bf559788fa0198c5fcc7ce7d5f = L.marker(
+                [-0.1836, -78.4865],
+                {
+}
+            ).addTo(map_ce70efbe1519ae59466de08361d100ef);
+        
+    
+            var icon_607acc33caa9b235caab324dec521197 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "lightgreen",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f83cbdc4a347d59a54da1d15d76e4b89 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a540ab2cea9584846fd16c573b06f40d = $(`<div id="html_a540ab2cea9584846fd16c573b06f40d" style="width: 100.0%; height: 100.0%;">Parque La Carolina - 1 visitas</div>`)[0];
+                popup_f83cbdc4a347d59a54da1d15d76e4b89.setContent(html_a540ab2cea9584846fd16c573b06f40d);
+            
+        
+
+        marker_18f1f2bf559788fa0198c5fcc7ce7d5f.bindPopup(popup_f83cbdc4a347d59a54da1d15d76e4b89)
+        ;
+
+        
+    
+    
+                marker_18f1f2bf559788fa0198c5fcc7ce7d5f.setIcon(icon_607acc33caa9b235caab324dec521197);
+            
+    
+            var marker_a406b96d5496d82fc617597a5c7f75fb = L.marker(
+                [-0.1835, -78.4866],
+                {
+}
+            ).addTo(map_ce70efbe1519ae59466de08361d100ef);
+        
+    
+            var icon_2bb225bf26a529b43ce16be15a8eac90 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "lightgreen",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_1dcc850c3d7892667544de6732d31768 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_295d8fa2a45e3da9cf57c523eea18bad = $(`<div id="html_295d8fa2a45e3da9cf57c523eea18bad" style="width: 100.0%; height: 100.0%;">Parque La Carolina - 1 visitas</div>`)[0];
+                popup_1dcc850c3d7892667544de6732d31768.setContent(html_295d8fa2a45e3da9cf57c523eea18bad);
+            
+        
+
+        marker_a406b96d5496d82fc617597a5c7f75fb.bindPopup(popup_1dcc850c3d7892667544de6732d31768)
+        ;
+
+        
+    
+    
+                marker_a406b96d5496d82fc617597a5c7f75fb.setIcon(icon_2bb225bf26a529b43ce16be15a8eac90);
+            
+    
+            var marker_4f803799f804f2d4c7f62b9fda8a1cd4 = L.marker(
+                [-0.1834, -78.4867],
+                {
+}
+            ).addTo(map_ce70efbe1519ae59466de08361d100ef);
+        
+    
+            var icon_4f9021be98c22a40174e6162cec3ff0e = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "lightgreen",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_499f5bb7fa476dfc8bb4f07e2751c745 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_98d8aeff7703d6dd4e209f853564d944 = $(`<div id="html_98d8aeff7703d6dd4e209f853564d944" style="width: 100.0%; height: 100.0%;">Parque La Carolina - 1 visitas</div>`)[0];
+                popup_499f5bb7fa476dfc8bb4f07e2751c745.setContent(html_98d8aeff7703d6dd4e209f853564d944);
+            
+        
+
+        marker_4f803799f804f2d4c7f62b9fda8a1cd4.bindPopup(popup_499f5bb7fa476dfc8bb4f07e2751c745)
+        ;
+
+        
+    
+    
+                marker_4f803799f804f2d4c7f62b9fda8a1cd4.setIcon(icon_4f9021be98c22a40174e6162cec3ff0e);
+            
+    
+            var marker_1fa18e5d95b37f8199d78ba0175ad7d8 = L.marker(
+                [-0.1833, -78.4868],
+                {
+}
+            ).addTo(map_ce70efbe1519ae59466de08361d100ef);
+        
+    
+            var icon_0bd30f63ceb09736fb10566d813ac223 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "lightgreen",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_c399d2560c85e8780ff1952d6df5c735 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f2de790c44c3378af591a5e68dde117a = $(`<div id="html_f2de790c44c3378af591a5e68dde117a" style="width: 100.0%; height: 100.0%;">Parque La Carolina - 1 visitas</div>`)[0];
+                popup_c399d2560c85e8780ff1952d6df5c735.setContent(html_f2de790c44c3378af591a5e68dde117a);
+            
+        
+
+        marker_1fa18e5d95b37f8199d78ba0175ad7d8.bindPopup(popup_c399d2560c85e8780ff1952d6df5c735)
+        ;
+
+        
+    
+    
+                marker_1fa18e5d95b37f8199d78ba0175ad7d8.setIcon(icon_0bd30f63ceb09736fb10566d813ac223);
+            
+    
+            var marker_cbcc0e3b635cd5f027bd200c36974b2d = L.marker(
+                [-0.1825, -78.4843],
+                {
+}
+            ).addTo(map_ce70efbe1519ae59466de08361d100ef);
+        
+    
+            var icon_5a1afdc2fe689865c3808561b01045b8 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_90465d0c95267e5b8a0778497ecac3f8 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c1f1e6d203f482ebe16b478dd1503bb8 = $(`<div id="html_c1f1e6d203f482ebe16b478dd1503bb8" style="width: 100.0%; height: 100.0%;">Gimnasio - La Mariscal - 1 visitas</div>`)[0];
+                popup_90465d0c95267e5b8a0778497ecac3f8.setContent(html_c1f1e6d203f482ebe16b478dd1503bb8);
+            
+        
+
+        marker_cbcc0e3b635cd5f027bd200c36974b2d.bindPopup(popup_90465d0c95267e5b8a0778497ecac3f8)
+        ;
+
+        
+    
+    
+                marker_cbcc0e3b635cd5f027bd200c36974b2d.setIcon(icon_5a1afdc2fe689865c3808561b01045b8);
+            
+    
+            var marker_b658a7940a845b788163a3dcafc74295 = L.marker(
+                [-0.1824, -78.4844],
+                {
+}
+            ).addTo(map_ce70efbe1519ae59466de08361d100ef);
+        
+    
+            var icon_c9874ab6e7c2597d9d30fb7909a19853 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_21dfdd3658e82379b3283abbbf67e718 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_fb11ac6df41939abdbf11cfa2efc27c4 = $(`<div id="html_fb11ac6df41939abdbf11cfa2efc27c4" style="width: 100.0%; height: 100.0%;">Gimnasio - La Mariscal - 1 visitas</div>`)[0];
+                popup_21dfdd3658e82379b3283abbbf67e718.setContent(html_fb11ac6df41939abdbf11cfa2efc27c4);
+            
+        
+
+        marker_b658a7940a845b788163a3dcafc74295.bindPopup(popup_21dfdd3658e82379b3283abbbf67e718)
+        ;
+
+        
+    
+    
+                marker_b658a7940a845b788163a3dcafc74295.setIcon(icon_c9874ab6e7c2597d9d30fb7909a19853);
+            
+    
+            var marker_cbae471cbb40b3212810219dcc4724d8 = L.marker(
+                [-0.1823, -78.4845],
+                {
+}
+            ).addTo(map_ce70efbe1519ae59466de08361d100ef);
+        
+    
+            var icon_cc88a988b96a4009d4773b100226f082 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_4c20e03acb41eca907fb6c1de0314e63 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5830a5209e9cff83330c7d8b47a9b557 = $(`<div id="html_5830a5209e9cff83330c7d8b47a9b557" style="width: 100.0%; height: 100.0%;">Gimnasio - La Mariscal - 2 visitas</div>`)[0];
+                popup_4c20e03acb41eca907fb6c1de0314e63.setContent(html_5830a5209e9cff83330c7d8b47a9b557);
+            
+        
+
+        marker_cbae471cbb40b3212810219dcc4724d8.bindPopup(popup_4c20e03acb41eca907fb6c1de0314e63)
+        ;
+
+        
+    
+    
+                marker_cbae471cbb40b3212810219dcc4724d8.setIcon(icon_cc88a988b96a4009d4773b100226f082);
+            
+    
+            var marker_34b822405f8a4d58ff33aa737f06c235 = L.marker(
+                [-0.1822, -78.4846],
+                {
+}
+            ).addTo(map_ce70efbe1519ae59466de08361d100ef);
+        
+    
+            var icon_116715c37adda0608bf5572d94d18299 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_9e96a9fe21f69cf5882427a2897201fb = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e541fcebac1c42576ac74ca744823c9f = $(`<div id="html_e541fcebac1c42576ac74ca744823c9f" style="width: 100.0%; height: 100.0%;">Gimnasio - La Mariscal - 1 visitas</div>`)[0];
+                popup_9e96a9fe21f69cf5882427a2897201fb.setContent(html_e541fcebac1c42576ac74ca744823c9f);
+            
+        
+
+        marker_34b822405f8a4d58ff33aa737f06c235.bindPopup(popup_9e96a9fe21f69cf5882427a2897201fb)
+        ;
+
+        
+    
+    
+                marker_34b822405f8a4d58ff33aa737f06c235.setIcon(icon_116715c37adda0608bf5572d94d18299);
+            
+    
+            var marker_dd6b43fe23274000a1fe70afbefb4a8e = L.marker(
+                [-0.1807, -78.4678],
+                {
+}
+            ).addTo(map_ce70efbe1519ae59466de08361d100ef);
+        
+    
+            var icon_c19eab0a5dcc8fa74f9a40f6fa351de8 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "pink",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_411645edaa65348662cdc4eefddf9f94 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2f1a4a05f5b4cff347f937ef444b61f7 = $(`<div id="html_2f1a4a05f5b4cff347f937ef444b61f7" style="width: 100.0%; height: 100.0%;">Plaza Grande - 1 visitas</div>`)[0];
+                popup_411645edaa65348662cdc4eefddf9f94.setContent(html_2f1a4a05f5b4cff347f937ef444b61f7);
+            
+        
+
+        marker_dd6b43fe23274000a1fe70afbefb4a8e.bindPopup(popup_411645edaa65348662cdc4eefddf9f94)
+        ;
+
+        
+    
+    
+                marker_dd6b43fe23274000a1fe70afbefb4a8e.setIcon(icon_c19eab0a5dcc8fa74f9a40f6fa351de8);
+            
+    
+            var marker_a119c3777b8a1dfdcd2333a28f718976 = L.marker(
+                [-0.18, -78.4787],
+                {
+}
+            ).addTo(map_ce70efbe1519ae59466de08361d100ef);
+        
+    
+            var icon_12c124aab830f2a66304e2fc0047bd62 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_df4aaac08ddda103042b1f6c91d31c46 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_80b9718758728b2fff51b541511227bc = $(`<div id="html_80b9718758728b2fff51b541511227bc" style="width: 100.0%; height: 100.0%;">Restaurante El Maple - 1 visitas</div>`)[0];
+                popup_df4aaac08ddda103042b1f6c91d31c46.setContent(html_80b9718758728b2fff51b541511227bc);
+            
+        
+
+        marker_a119c3777b8a1dfdcd2333a28f718976.bindPopup(popup_df4aaac08ddda103042b1f6c91d31c46)
+        ;
+
+        
+    
+    
+                marker_a119c3777b8a1dfdcd2333a28f718976.setIcon(icon_12c124aab830f2a66304e2fc0047bd62);
+            
+    
+            var marker_8426426e1db01db89290ae927d36eae4 = L.marker(
+                [-0.1799, -78.4788],
+                {
+}
+            ).addTo(map_ce70efbe1519ae59466de08361d100ef);
+        
+    
+            var icon_e7f5f6cc916d88d70d71739303c0331a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_0b49e986f7aa35c49b419f157cd767ff = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6d71e28dffa57f3fdbd0516c0ffdfaf6 = $(`<div id="html_6d71e28dffa57f3fdbd0516c0ffdfaf6" style="width: 100.0%; height: 100.0%;">Restaurante El Maple - 1 visitas</div>`)[0];
+                popup_0b49e986f7aa35c49b419f157cd767ff.setContent(html_6d71e28dffa57f3fdbd0516c0ffdfaf6);
+            
+        
+
+        marker_8426426e1db01db89290ae927d36eae4.bindPopup(popup_0b49e986f7aa35c49b419f157cd767ff)
+        ;
+
+        
+    
+    
+                marker_8426426e1db01db89290ae927d36eae4.setIcon(icon_e7f5f6cc916d88d70d71739303c0331a);
+            
+    
+            var marker_f99c45acb2c16969edf8b64cb7581983 = L.marker(
+                [-0.1798, -78.4789],
+                {
+}
+            ).addTo(map_ce70efbe1519ae59466de08361d100ef);
+        
+    
+            var icon_8f05f8a750da839d881d3fe39141e1fd = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_7226ca20141da34639453c6267f0dbc0 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1c7dd1d7aaf20c07a08a1c6256a95e18 = $(`<div id="html_1c7dd1d7aaf20c07a08a1c6256a95e18" style="width: 100.0%; height: 100.0%;">Restaurante El Maple - 1 visitas</div>`)[0];
+                popup_7226ca20141da34639453c6267f0dbc0.setContent(html_1c7dd1d7aaf20c07a08a1c6256a95e18);
+            
+        
+
+        marker_f99c45acb2c16969edf8b64cb7581983.bindPopup(popup_7226ca20141da34639453c6267f0dbc0)
+        ;
+
+        
+    
+    
+                marker_f99c45acb2c16969edf8b64cb7581983.setIcon(icon_8f05f8a750da839d881d3fe39141e1fd);
+            
+    
+            var marker_f2168faa105af7effc37b3bb94b75c7a = L.marker(
+                [-0.1797, -78.479],
+                {
+}
+            ).addTo(map_ce70efbe1519ae59466de08361d100ef);
+        
+    
+            var icon_04d2a4138596eabfb059dfbcc8991150 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_a976174c6eebdab066bd8c418d7930c0 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8f54041390d58906d571ebc410bceb39 = $(`<div id="html_8f54041390d58906d571ebc410bceb39" style="width: 100.0%; height: 100.0%;">Restaurante El Maple - 1 visitas</div>`)[0];
+                popup_a976174c6eebdab066bd8c418d7930c0.setContent(html_8f54041390d58906d571ebc410bceb39);
+            
+        
+
+        marker_f2168faa105af7effc37b3bb94b75c7a.bindPopup(popup_a976174c6eebdab066bd8c418d7930c0)
+        ;
+
+        
+    
+    
+                marker_f2168faa105af7effc37b3bb94b75c7a.setIcon(icon_04d2a4138596eabfb059dfbcc8991150);
+            
+    
+            var marker_8a1fc8eb36cebdea07af6f5db7cca01d = L.marker(
+                [-0.179, -78.4796],
+                {
+}
+            ).addTo(map_ce70efbe1519ae59466de08361d100ef);
+        
+    
+            var icon_7952b815c1bc55dbd3b206f8db41c9cd = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "darkblue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_7d50984dba6fe9f499054b79bb8b44fd = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8b55a9ea468f6a6e6e207d6739b76411 = $(`<div id="html_8b55a9ea468f6a6e6e207d6739b76411" style="width: 100.0%; height: 100.0%;">Banco Pichincha - 1 visitas</div>`)[0];
+                popup_7d50984dba6fe9f499054b79bb8b44fd.setContent(html_8b55a9ea468f6a6e6e207d6739b76411);
+            
+        
+
+        marker_8a1fc8eb36cebdea07af6f5db7cca01d.bindPopup(popup_7d50984dba6fe9f499054b79bb8b44fd)
+        ;
+
+        
+    
+    
+                marker_8a1fc8eb36cebdea07af6f5db7cca01d.setIcon(icon_7952b815c1bc55dbd3b206f8db41c9cd);
+            
+    
+            var marker_b6c9b76739e418d6aff439f420fb5cf6 = L.marker(
+                [-0.1789, -78.4798],
+                {
+}
+            ).addTo(map_ce70efbe1519ae59466de08361d100ef);
+        
+    
+            var icon_e52ebd4ca4cdf4945fc1f259a7693b89 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "darkblue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_42d9b87181503bb25610095d93349666 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_fe61e9f091a32362c46d94f775c1aaf0 = $(`<div id="html_fe61e9f091a32362c46d94f775c1aaf0" style="width: 100.0%; height: 100.0%;">Banco Pichincha - 1 visitas</div>`)[0];
+                popup_42d9b87181503bb25610095d93349666.setContent(html_fe61e9f091a32362c46d94f775c1aaf0);
+            
+        
+
+        marker_b6c9b76739e418d6aff439f420fb5cf6.bindPopup(popup_42d9b87181503bb25610095d93349666)
+        ;
+
+        
+    
+    
+                marker_b6c9b76739e418d6aff439f420fb5cf6.setIcon(icon_e52ebd4ca4cdf4945fc1f259a7693b89);
+            
+    
+            var marker_3bc2f13f8d3f3e7ca41153a31c9c18ec = L.marker(
+                [-0.178, -78.4821],
+                {
+}
+            ).addTo(map_ce70efbe1519ae59466de08361d100ef);
+        
+    
+            var icon_45e4e7e19950f9c8c18b51721829d030 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "beige",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_7a72f4772760f55d63625b51e6762071 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0c2dc710cd57f1e08f0e5c98ffaa2b1b = $(`<div id="html_0c2dc710cd57f1e08f0e5c98ffaa2b1b" style="width: 100.0%; height: 100.0%;">Café Galletti - 1 visitas</div>`)[0];
+                popup_7a72f4772760f55d63625b51e6762071.setContent(html_0c2dc710cd57f1e08f0e5c98ffaa2b1b);
+            
+        
+
+        marker_3bc2f13f8d3f3e7ca41153a31c9c18ec.bindPopup(popup_7a72f4772760f55d63625b51e6762071)
+        ;
+
+        
+    
+    
+                marker_3bc2f13f8d3f3e7ca41153a31c9c18ec.setIcon(icon_45e4e7e19950f9c8c18b51721829d030);
+            
+    
+            var marker_4dcd6fd03a3cb6f9b19e424e51363073 = L.marker(
+                [-0.1779, -78.4822],
+                {
+}
+            ).addTo(map_ce70efbe1519ae59466de08361d100ef);
+        
+    
+            var icon_20059c39d720d28733f003468b5e9847 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "beige",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f525bf9927ff37a30f24cc83bc599608 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c941ba0502c77b573fc0091facb8dbc7 = $(`<div id="html_c941ba0502c77b573fc0091facb8dbc7" style="width: 100.0%; height: 100.0%;">Café Galletti - 1 visitas</div>`)[0];
+                popup_f525bf9927ff37a30f24cc83bc599608.setContent(html_c941ba0502c77b573fc0091facb8dbc7);
+            
+        
+
+        marker_4dcd6fd03a3cb6f9b19e424e51363073.bindPopup(popup_f525bf9927ff37a30f24cc83bc599608)
+        ;
+
+        
+    
+    
+                marker_4dcd6fd03a3cb6f9b19e424e51363073.setIcon(icon_20059c39d720d28733f003468b5e9847);
+            
+    
+            var marker_e59d903c89fc11dc8ed44819be139d3c = L.marker(
+                [-0.1778, -78.4823],
+                {
+}
+            ).addTo(map_ce70efbe1519ae59466de08361d100ef);
+        
+    
+            var icon_79a7e690421efe7a1a43972d9a5ba506 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "beige",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_c63de5f169531dcb057b102ed567d6b0 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e227b4f34283e3bac793efdf74aea9d5 = $(`<div id="html_e227b4f34283e3bac793efdf74aea9d5" style="width: 100.0%; height: 100.0%;">Café Galletti - 1 visitas</div>`)[0];
+                popup_c63de5f169531dcb057b102ed567d6b0.setContent(html_e227b4f34283e3bac793efdf74aea9d5);
+            
+        
+
+        marker_e59d903c89fc11dc8ed44819be139d3c.bindPopup(popup_c63de5f169531dcb057b102ed567d6b0)
+        ;
+
+        
+    
+    
+                marker_e59d903c89fc11dc8ed44819be139d3c.setIcon(icon_79a7e690421efe7a1a43972d9a5ba506);
+            
+    
+            var marker_2ca2df2884e7e65a092507ae4a19ba59 = L.marker(
+                [-0.1768, -78.4801],
+                {
+}
+            ).addTo(map_ce70efbe1519ae59466de08361d100ef);
+        
+    
+            var icon_5554c357f5a6a47a26d5135ad5deb4bc = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_c36be7c270c4c2a05797d708710d6b2b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_663c32593e9dc9b9a3fa5cdd7c5d0ef8 = $(`<div id="html_663c32593e9dc9b9a3fa5cdd7c5d0ef8" style="width: 100.0%; height: 100.0%;">Trabajo - Av. República - 1 visitas</div>`)[0];
+                popup_c36be7c270c4c2a05797d708710d6b2b.setContent(html_663c32593e9dc9b9a3fa5cdd7c5d0ef8);
+            
+        
+
+        marker_2ca2df2884e7e65a092507ae4a19ba59.bindPopup(popup_c36be7c270c4c2a05797d708710d6b2b)
+        ;
+
+        
+    
+    
+                marker_2ca2df2884e7e65a092507ae4a19ba59.setIcon(icon_5554c357f5a6a47a26d5135ad5deb4bc);
+            
+    
+            var marker_22a69c75b754bb242f07e5ecc8d008b5 = L.marker(
+                [-0.1767, -78.4805],
+                {
+}
+            ).addTo(map_ce70efbe1519ae59466de08361d100ef);
+        
+    
+            var icon_0a75ff6728c5f1b8ee885c3f2e8a394c = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_ca37a0b98d8cb1f25e48a0b83e10fb7b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_09d6c480316b26061b68b8d41255193a = $(`<div id="html_09d6c480316b26061b68b8d41255193a" style="width: 100.0%; height: 100.0%;">Trabajo - Av. República - 1 visitas</div>`)[0];
+                popup_ca37a0b98d8cb1f25e48a0b83e10fb7b.setContent(html_09d6c480316b26061b68b8d41255193a);
+            
+        
+
+        marker_22a69c75b754bb242f07e5ecc8d008b5.bindPopup(popup_ca37a0b98d8cb1f25e48a0b83e10fb7b)
+        ;
+
+        
+    
+    
+                marker_22a69c75b754bb242f07e5ecc8d008b5.setIcon(icon_0a75ff6728c5f1b8ee885c3f2e8a394c);
+            
+    
+            var marker_62483391e8282737651cfc9b4302e631 = L.marker(
+                [-0.1766, -78.4804],
+                {
+}
+            ).addTo(map_ce70efbe1519ae59466de08361d100ef);
+        
+    
+            var icon_b0ce36222331c54a10579ade566eb939 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_ea290b853e5dbea99b29534e4bb44936 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3083cdd6234178820fa751040a430a28 = $(`<div id="html_3083cdd6234178820fa751040a430a28" style="width: 100.0%; height: 100.0%;">Trabajo - Av. República - 2 visitas</div>`)[0];
+                popup_ea290b853e5dbea99b29534e4bb44936.setContent(html_3083cdd6234178820fa751040a430a28);
+            
+        
+
+        marker_62483391e8282737651cfc9b4302e631.bindPopup(popup_ea290b853e5dbea99b29534e4bb44936)
+        ;
+
+        
+    
+    
+                marker_62483391e8282737651cfc9b4302e631.setIcon(icon_b0ce36222331c54a10579ade566eb939);
+            
+    
+            var marker_9e7ba72d210fa27e6382a9eb24434201 = L.marker(
+                [-0.1765, -78.4803],
+                {
+}
+            ).addTo(map_ce70efbe1519ae59466de08361d100ef);
+        
+    
+            var icon_cc53bb3e2ebe7843cc5da9e6e1f2ccb2 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_38c67d7b6124d08a45b97a05fcd9aa74 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_37a5c565b482da018f246e9124e7fae7 = $(`<div id="html_37a5c565b482da018f246e9124e7fae7" style="width: 100.0%; height: 100.0%;">Trabajo - Av. República - 2 visitas</div>`)[0];
+                popup_38c67d7b6124d08a45b97a05fcd9aa74.setContent(html_37a5c565b482da018f246e9124e7fae7);
+            
+        
+
+        marker_9e7ba72d210fa27e6382a9eb24434201.bindPopup(popup_38c67d7b6124d08a45b97a05fcd9aa74)
+        ;
+
+        
+    
+    
+                marker_9e7ba72d210fa27e6382a9eb24434201.setIcon(icon_cc53bb3e2ebe7843cc5da9e6e1f2ccb2);
+            
+    
+            var marker_0d8986bc9006e220672dab885dc619a1 = L.marker(
+                [-0.1764, -78.4802],
+                {
+}
+            ).addTo(map_ce70efbe1519ae59466de08361d100ef);
+        
+    
+            var icon_774bcae2ce4fe2724ed435dd4b352968 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_73a20fbdfbf4dcb4cfb2287a6a919ad3 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4144e0d8591fcef9520f1d580a17cefc = $(`<div id="html_4144e0d8591fcef9520f1d580a17cefc" style="width: 100.0%; height: 100.0%;">Trabajo - Av. República - 1 visitas</div>`)[0];
+                popup_73a20fbdfbf4dcb4cfb2287a6a919ad3.setContent(html_4144e0d8591fcef9520f1d580a17cefc);
+            
+        
+
+        marker_0d8986bc9006e220672dab885dc619a1.bindPopup(popup_73a20fbdfbf4dcb4cfb2287a6a919ad3)
+        ;
+
+        
+    
+    
+                marker_0d8986bc9006e220672dab885dc619a1.setIcon(icon_774bcae2ce4fe2724ed435dd4b352968);
+            
+    
+            var marker_b521c5d9336dc71feff00ec076661190 = L.marker(
+                [-0.1763, -78.4806],
+                {
+}
+            ).addTo(map_ce70efbe1519ae59466de08361d100ef);
+        
+    
+            var icon_aa18bc39b9fb57639d5c1a6672d5c677 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_a2eb51ba0c18dd52c259336d740fe9ae = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e67e096ac740a71ee228130f0462029d = $(`<div id="html_e67e096ac740a71ee228130f0462029d" style="width: 100.0%; height: 100.0%;">Trabajo - Av. República - 1 visitas</div>`)[0];
+                popup_a2eb51ba0c18dd52c259336d740fe9ae.setContent(html_e67e096ac740a71ee228130f0462029d);
+            
+        
+
+        marker_b521c5d9336dc71feff00ec076661190.bindPopup(popup_a2eb51ba0c18dd52c259336d740fe9ae)
+        ;
+
+        
+    
+    
+                marker_b521c5d9336dc71feff00ec076661190.setIcon(icon_aa18bc39b9fb57639d5c1a6672d5c677);
+            
+    
+            var marker_1b95d5f1ccd86b5c939384da3391648c = L.marker(
+                [-0.1712, -78.4823],
+                {
+}
+            ).addTo(map_ce70efbe1519ae59466de08361d100ef);
+        
+    
+            var icon_980d7e59de701b9eb10be925a19eefbe = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "pink",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_66a2f752f8d3d4989356386a7c31307f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3bb7913c9bc9553a541453812ca99007 = $(`<div id="html_3bb7913c9bc9553a541453812ca99007" style="width: 100.0%; height: 100.0%;">Basílica del Voto Nacional - 1 visitas</div>`)[0];
+                popup_66a2f752f8d3d4989356386a7c31307f.setContent(html_3bb7913c9bc9553a541453812ca99007);
+            
+        
+
+        marker_1b95d5f1ccd86b5c939384da3391648c.bindPopup(popup_66a2f752f8d3d4989356386a7c31307f)
+        ;
+
+        
+    
+    
+                marker_1b95d5f1ccd86b5c939384da3391648c.setIcon(icon_980d7e59de701b9eb10be925a19eefbe);
+            
+    
+            var marker_7d937eb9333424c9ce05ef5d8d476978 = L.marker(
+                [-0.1704, -78.4809],
+                {
+}
+            ).addTo(map_ce70efbe1519ae59466de08361d100ef);
+        
+    
+            var icon_167d9ebbccd836964365def91ffd886e = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_e5a78c9d4d5022bab726aba3acdd9e01 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_486bc9636f01a873a3839f5730555818 = $(`<div id="html_486bc9636f01a873a3839f5730555818" style="width: 100.0%; height: 100.0%;">Quicentro Shopping - 1 visitas</div>`)[0];
+                popup_e5a78c9d4d5022bab726aba3acdd9e01.setContent(html_486bc9636f01a873a3839f5730555818);
+            
+        
+
+        marker_7d937eb9333424c9ce05ef5d8d476978.bindPopup(popup_e5a78c9d4d5022bab726aba3acdd9e01)
+        ;
+
+        
+    
+    
+                marker_7d937eb9333424c9ce05ef5d8d476978.setIcon(icon_167d9ebbccd836964365def91ffd886e);
+            
+    
+            var marker_cbb03520906f2d0c7cc07239a117f0f9 = L.marker(
+                [-0.1703, -78.481],
+                {
+}
+            ).addTo(map_ce70efbe1519ae59466de08361d100ef);
+        
+    
+            var icon_b495f0a2735e08f20a9109df2a538e99 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_e51d8edc8ae8d5445387bd2c349d397c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d197bf687dd00256706466d576e5c544 = $(`<div id="html_d197bf687dd00256706466d576e5c544" style="width: 100.0%; height: 100.0%;">Quicentro Shopping - 1 visitas</div>`)[0];
+                popup_e51d8edc8ae8d5445387bd2c349d397c.setContent(html_d197bf687dd00256706466d576e5c544);
+            
+        
+
+        marker_cbb03520906f2d0c7cc07239a117f0f9.bindPopup(popup_e51d8edc8ae8d5445387bd2c349d397c)
+        ;
+
+        
+    
+    
+                marker_cbb03520906f2d0c7cc07239a117f0f9.setIcon(icon_b495f0a2735e08f20a9109df2a538e99);
+            
+    
+            var marker_d1bec0a0a1c692f46beb0e342062300e = L.marker(
+                [-0.1702, -78.4811],
+                {
+}
+            ).addTo(map_ce70efbe1519ae59466de08361d100ef);
+        
+    
+            var icon_1ff4fcb782531a5180535e72d2224726 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_51ff107a9330a237ace2185663e8aa65 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e5f7a849dad00ecf5496adcf12159c9e = $(`<div id="html_e5f7a849dad00ecf5496adcf12159c9e" style="width: 100.0%; height: 100.0%;">Quicentro Shopping - 1 visitas</div>`)[0];
+                popup_51ff107a9330a237ace2185663e8aa65.setContent(html_e5f7a849dad00ecf5496adcf12159c9e);
+            
+        
+
+        marker_d1bec0a0a1c692f46beb0e342062300e.bindPopup(popup_51ff107a9330a237ace2185663e8aa65)
+        ;
+
+        
+    
+    
+                marker_d1bec0a0a1c692f46beb0e342062300e.setIcon(icon_1ff4fcb782531a5180535e72d2224726);
+            
+    
+            var marker_caf52af87f7871b83249de0e1ae2f2c3 = L.marker(
+                [-0.1701, -78.4812],
+                {
+}
+            ).addTo(map_ce70efbe1519ae59466de08361d100ef);
+        
+    
+            var icon_e40118bc900fb9eb32306e55467b0257 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_9e42c24e4cc5481cb2411a946ac17754 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_11e1df5018b370e3fa0236010446c064 = $(`<div id="html_11e1df5018b370e3fa0236010446c064" style="width: 100.0%; height: 100.0%;">Quicentro Shopping - 1 visitas</div>`)[0];
+                popup_9e42c24e4cc5481cb2411a946ac17754.setContent(html_11e1df5018b370e3fa0236010446c064);
+            
+        
+
+        marker_caf52af87f7871b83249de0e1ae2f2c3.bindPopup(popup_9e42c24e4cc5481cb2411a946ac17754)
+        ;
+
+        
+    
+    
+                marker_caf52af87f7871b83249de0e1ae2f2c3.setIcon(icon_e40118bc900fb9eb32306e55467b0257);
+            
+    
+            var marker_589c6bfc4132092d488f35397507625d = L.marker(
+                [-0.17, -78.4814],
+                {
+}
+            ).addTo(map_ce70efbe1519ae59466de08361d100ef);
+        
+    
+            var icon_4987ee240112be1c85b79cc5cdd1834e = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_ed32cd4ed6bbdcb3d0e94f4570628e04 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4ddca62fedc10ab1804740f7d3a58d38 = $(`<div id="html_4ddca62fedc10ab1804740f7d3a58d38" style="width: 100.0%; height: 100.0%;">Quicentro Shopping - 1 visitas</div>`)[0];
+                popup_ed32cd4ed6bbdcb3d0e94f4570628e04.setContent(html_4ddca62fedc10ab1804740f7d3a58d38);
+            
+        
+
+        marker_589c6bfc4132092d488f35397507625d.bindPopup(popup_ed32cd4ed6bbdcb3d0e94f4570628e04)
+        ;
+
+        
+    
+    
+                marker_589c6bfc4132092d488f35397507625d.setIcon(icon_4987ee240112be1c85b79cc5cdd1834e);
+            
+    
+            var marker_8d84cbf587b876c39284a042142b136b = L.marker(
+                [-0.0025, -78.4555],
+                {
+}
+            ).addTo(map_ce70efbe1519ae59466de08361d100ef);
+        
+    
+            var icon_f7fb3aa7e67faac92cee896621f3bb59 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "pink",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_7422ab7714f1ee757d7bbd19ab788da8 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_418dbd96cd6544dea587ec1aff0da080 = $(`<div id="html_418dbd96cd6544dea587ec1aff0da080" style="width: 100.0%; height: 100.0%;">Ciudad Mitad del Mundo - 1 visitas</div>`)[0];
+                popup_7422ab7714f1ee757d7bbd19ab788da8.setContent(html_418dbd96cd6544dea587ec1aff0da080);
+            
+        
+
+        marker_8d84cbf587b876c39284a042142b136b.bindPopup(popup_7422ab7714f1ee757d7bbd19ab788da8)
+        ;
+
+        
+    
+    
+                marker_8d84cbf587b876c39284a042142b136b.setIcon(icon_f7fb3aa7e67faac92cee896621f3bb59);
+            
+    
+            var marker_cff1932cf0c8b7e630b97391e19c2e31 = L.marker(
+                [-0.0022, -78.4558],
+                {
+}
+            ).addTo(map_ce70efbe1519ae59466de08361d100ef);
+        
+    
+            var icon_6d1a440bf8d01f46bd319a8ea014f1e9 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "pink",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_701ccd3ad975240f9e10dd6659704262 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_67ebc4897654096c057e15c467e04a8f = $(`<div id="html_67ebc4897654096c057e15c467e04a8f" style="width: 100.0%; height: 100.0%;">Mitad del Mundo - 1 visitas</div>`)[0];
+                popup_701ccd3ad975240f9e10dd6659704262.setContent(html_67ebc4897654096c057e15c467e04a8f);
+            
+        
+
+        marker_cff1932cf0c8b7e630b97391e19c2e31.bindPopup(popup_701ccd3ad975240f9e10dd6659704262)
+        ;
+
+        
+    
+    
+                marker_cff1932cf0c8b7e630b97391e19c2e31.setIcon(icon_6d1a440bf8d01f46bd319a8ea014f1e9);
+            
+    
+            var marker_4d8d31bdd3f2aac32246f922d83ce3f2 = L.marker(
+                [-0.002, -78.456],
+                {
+}
+            ).addTo(map_ce70efbe1519ae59466de08361d100ef);
+        
+    
+            var icon_9e581b12b1b7886feb2d6acf63961304 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "pink",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_4bf6dd61bba25fc7f85ba5d0e0d83dc2 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4290073b0e501f1164caf954227ef822 = $(`<div id="html_4290073b0e501f1164caf954227ef822" style="width: 100.0%; height: 100.0%;">Museo Intiñan - 1 visitas</div>`)[0];
+                popup_4bf6dd61bba25fc7f85ba5d0e0d83dc2.setContent(html_4290073b0e501f1164caf954227ef822);
+            
+        
+
+        marker_4d8d31bdd3f2aac32246f922d83ce3f2.bindPopup(popup_4bf6dd61bba25fc7f85ba5d0e0d83dc2)
+        ;
+
+        
+    
+    
+                marker_4d8d31bdd3f2aac32246f922d83ce3f2.setIcon(icon_9e581b12b1b7886feb2d6acf63961304);
+            
+</script>
+</html>
